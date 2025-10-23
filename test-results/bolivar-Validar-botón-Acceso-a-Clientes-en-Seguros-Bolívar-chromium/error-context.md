@@ -1,0 +1,360 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - generic [ref=e7]:
+    - tablist [ref=e17]:
+      - tab "Personas" [expanded] [selected]:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Personas
+      - tab "Empresas" [ref=e18]:
+        - generic [ref=e22] [cursor=pointer]: Empresas
+      - tab "ARL" [ref=e23]:
+        - generic [ref=e27] [cursor=pointer]: ARL
+      - tab "Clientes Davivienda" [ref=e28]:
+        - generic [ref=e32] [cursor=pointer]: Clientes Davivienda
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - link "Seguros Bolívar":
+          - /url: /
+        - generic [ref=e35]:
+          - button "Seguros " [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: Seguros
+            - generic [ref=e40]: 
+          - button "Títulos de Capitalización " [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: Títulos de Capitalización
+            - generic [ref=e45]: 
+          - button "Trámites " [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: Trámites
+            - generic [ref=e50]: 
+          - button "Conózcanos " [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: Conózcanos
+            - generic [ref=e55]: 
+      - generic [ref=e56]:
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - searchbox "Buscar"
+          - button "searchini":
+            - generic [ref=e62]: 
+          - button "searchini"
+        - button "Pagos" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: 
+          - generic [ref=e68]: Pagos
+        - button "Acceso Clientes" [ref=e72] [cursor=pointer]:
+          - generic [ref=e73]: 
+          - generic [ref=e74]: Acceso Clientes
+    - text:   
+  - generic [ref=e79]:
+    - generic "Ir a la imagen anterior" [ref=e80] [cursor=pointer]: 
+    - generic [ref=e87]:
+      - generic [ref=e95]:
+        - paragraph [ref=e96]: Elija nuestros seguros de vida
+        - paragraph [ref=e98]: Disfrute seguros hechos para acompañar cada etapa de su vida y la de su familia.
+        - link "Conózcalos aquí" [ref=e100] [cursor=pointer]:
+          - /url: https://digital.experienciasbolivar.segurosbolivar.com/seguro-vida-portafolio-tranquilidad?utm_source=segurosbolivar.com&utm_medium=Banner&utm_campaign=Banner_principal_home&utm_channel=Organico
+      - generic [ref=e108]:
+        - paragraph [ref=e109]: En Seguros Bolívar no comercializaremos SOAT
+        - paragraph [ref=e111]:
+          - text: A partir del 3 de octubre de 2025
+          - strong [ref=e112]: no venderemos nuevas pólizas de SOAT
+          - text: .
+        - link "Conozca más" [ref=e114] [cursor=pointer]:
+          - /url: /soat
+      - generic [ref=e122]:
+        - paragraph [ref=e123]: Su salud es nuestra prioridad
+        - paragraph [ref=e125]: Conozca nuestros planes de Salud Bolívar.
+        - link "Cotice su plan" [ref=e127] [cursor=pointer]:
+          - /url: https://digital.experienciasbolivar.segurosbolivar.com/seguro-salud-integral?utm_source=segurosbolivar.com&utm_medium=Banner&utm_campaign=Banner_principal_home
+      - generic [ref=e135]:
+        - paragraph [ref=e136]: Para cada conductor, tenemos un seguro a la medida
+        - paragraph [ref=e138]: Conozca nuestros seguros para carro y encuentre la mejor forma de estar siempre protegido.
+        - link "Cotice su seguro" [ref=e140] [cursor=pointer]:
+          - /url: https://digital.experienciasbolivar.segurosbolivar.com/seguro-para-carros?utm_source=segurosbolivar.com&utm_medium=Banner&utm_campaign=Banner_principal_home
+      - generic [ref=e148]:
+        - paragraph [ref=e149]: Elija nuestros seguros de vida
+        - paragraph [ref=e151]: Disfrute seguros hechos para acompañar cada etapa de su vida y la de su familia.
+        - link "Conózcalos aquí" [ref=e153] [cursor=pointer]:
+          - /url: https://digital.experienciasbolivar.segurosbolivar.com/seguro-vida-portafolio-tranquilidad?utm_source=segurosbolivar.com&utm_medium=Banner&utm_campaign=Banner_principal_home&utm_channel=Organico
+      - generic [ref=e161]:
+        - paragraph [ref=e162]: En Seguros Bolívar no comercializaremos SOAT
+        - paragraph [ref=e164]:
+          - text: A partir del 3 de octubre de 2025
+          - strong [ref=e165]: no venderemos nuevas pólizas de SOAT
+          - text: .
+        - link "Conozca más" [ref=e167] [cursor=pointer]:
+          - /url: /soat
+    - generic [ref=e169] [cursor=pointer]: 
+    - generic "Ir a la siguiente imagen" [ref=e170] [cursor=pointer]: 
+  - generic [ref=e173]:
+    - heading [level=1]
+    - generic [ref=e174]:
+      - link "item.icon.alt Descargar SOAT" [ref=e176] [cursor=pointer]:
+        - /url: /descargar-soat
+        - img "item.icon.alt" [ref=e177]
+        - text: Descargar SOAT
+      - link "item.icon.alt Declaración de renta" [ref=e179] [cursor=pointer]:
+        - /url: https://clientes.segurosbolivar.com/login?redirect=certificaciones
+        - img "item.icon.alt" [ref=e180]
+        - text: Declaración de renta
+      - link "item.icon.alt Indemnizaciones" [ref=e182] [cursor=pointer]:
+        - /url: https://www.segurosbolivar.com/wps/portal/oficinavirtual/aviso-siniestros/home/home/home/home/home
+        - img "item.icon.alt" [ref=e183]
+        - text: Indemnizaciones
+      - link "item.icon.alt Citas Médicas" [ref=e185] [cursor=pointer]:
+        - /url: https://bolivarconmigo.com/agendamiento-login/?utm_source=seguros_bolivar&utm_medium=web&utm_campaign=citas_medicas
+        - img "item.icon.alt" [ref=e186]
+        - text: Citas Médicas
+      - link "item.icon.alt Directorios médicos" [ref=e188] [cursor=pointer]:
+        - /url: /directorios-medicos
+        - img "item.icon.alt" [ref=e189]
+        - text: Directorios médicos
+      - link "item.icon.alt Canales de atención" [ref=e191] [cursor=pointer]:
+        - /url: /canales-de-atencion
+        - img "item.icon.alt" [ref=e192]
+        - text: Canales de atención
+  - generic [ref=e195]:
+    - heading "Nuestros seguros destacados" [level=2] [ref=e196]
+    - generic [ref=e197]:
+      - tablist [ref=e200]:
+        - generic [ref=e201]:
+          - tab " Autos" [selected] [ref=e202] [cursor=pointer]:
+            - generic [ref=e203]:
+              - generic [ref=e204]: 
+              - paragraph [ref=e205]: Autos
+          - tab " Salud" [ref=e206] [cursor=pointer]:
+            - generic [ref=e207]:
+              - generic [ref=e208]: 
+              - paragraph [ref=e209]: Salud
+          - tab " Vida" [ref=e210] [cursor=pointer]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: 
+              - paragraph [ref=e213]: Vida
+          - tab " Hogar" [ref=e214] [cursor=pointer]:
+            - generic [ref=e215]:
+              - generic [ref=e216]: 
+              - paragraph [ref=e217]: Hogar
+      - generic [ref=e218]:
+        - tabpanel " Autos" [ref=e219]:
+          - generic [ref=e221]:
+            - generic [ref=e222]:
+              - heading "Seguro para Carros" [level=3] [ref=e223]
+              - paragraph [ref=e224]: Para cada conductor, tenemos un seguro a la medida
+              - list [ref=e226]:
+                - listitem [ref=e227]:  Proteja su carro de daños materiales o lesiones causadas a otras personas.
+                - listitem [ref=e228]:  Reciba protección ante daños o robo de pequeños accesorios.
+                - listitem [ref=e229]:
+                  - text:  Gestione su seguro y solicite asistencias desde nuestra
+                  - text: App Bolívar Conmigo.
+              - button " Conozca nuestros planes" [ref=e231] [cursor=pointer]:
+                - generic [ref=e232]: 
+                - generic [ref=e233]: Conozca nuestros planes
+            - img "image nuestros seguros" [ref=e234]
+        - tabpanel " Salud" [ref=e235]
+        - tabpanel " Vida" [ref=e236]
+        - tabpanel " Hogar" [ref=e237]
+  - generic [ref=e239]:
+    - generic [ref=e240]:
+      - heading "Nuestro blog" [level=2] [ref=e241]
+      - link "VISITAR EL BLOG >" [ref=e242] [cursor=pointer]:
+        - /url: /blog/
+    - generic [ref=e245]:
+      - generic [ref=e251]:
+        - link [ref=e253] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/tendencias/panorama-de-crecimiento-innovacion-y-expansion-en-seguros/
+        - link "Tendencias Panorama de crecimiento, innovación y expansión en seguros Crecimiento, innovación y sostenibilidad, así avanza Seguros Bolívar en 2025, fortaleciendo la confianza y la protección de los colombianos." [ref=e256] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/tendencias/panorama-de-crecimiento-innovacion-y-expansion-en-seguros/
+          - generic [ref=e257]: Tendencias
+          - heading "Panorama de crecimiento, innovación y expansión en seguros" [level=3] [ref=e258]
+          - paragraph [ref=e259]: Crecimiento, innovación y sostenibilidad, así avanza Seguros Bolívar en 2025, fortaleciendo la confianza y la protección de los colombianos.
+        - link "Leer más" [ref=e261] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/tendencias/panorama-de-crecimiento-innovacion-y-expansion-en-seguros/
+      - generic [ref=e267]:
+        - link [ref=e269] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/el-poder-del-lider-imperfecto-con-autenticidad/
+        - link "Tendencias La imperfección como pilar del nuevo liderazgo Descubra en Charlas a Otro Nivel cómo la imperfección y la autenticidad transforman el liderazgo y la gestión del talento humano." [ref=e272] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/el-poder-del-lider-imperfecto-con-autenticidad/
+          - generic [ref=e273]: Tendencias
+          - heading "La imperfección como pilar del nuevo liderazgo" [level=3] [ref=e274]
+          - paragraph [ref=e275]: Descubra en Charlas a Otro Nivel cómo la imperfección y la autenticidad transforman el liderazgo y la gestión del talento humano.
+        - link "Leer más" [ref=e277] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/el-poder-del-lider-imperfecto-con-autenticidad/
+      - generic [ref=e283]:
+        - link [ref=e285] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/elegirse-a-uno-mismo-el-camino-a-la-tranquilidad/
+        - link "Tendencias El arte de elegirse a uno mismo con Beatriz Helena Álvarez Descubra en este nuevo episodio, de qué forma el autocuidado consciente y la autenticidad pueden transformar su vida." [ref=e288] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/elegirse-a-uno-mismo-el-camino-a-la-tranquilidad/
+          - generic [ref=e289]: Tendencias
+          - heading "El arte de elegirse a uno mismo con Beatriz Helena Álvarez" [level=3] [ref=e290]
+          - paragraph [ref=e291]: Descubra en este nuevo episodio, de qué forma el autocuidado consciente y la autenticidad pueden transformar su vida.
+        - link "Leer más" [ref=e293] [cursor=pointer]:
+          - /url: https://www.segurosbolivar.com/blog/podcast/elegirse-a-uno-mismo-el-camino-a-la-tranquilidad/
+  - link "https://d9b6rardqz97a.cloudfront.net/wp-content/uploads/2025/01/28175743/compra-asistencias-servicios-Bol-escritorio-min-2048x235.webp" [ref=e297] [cursor=pointer]:
+    - /url: https://paquetesdeasistencia.serviciosbolivar.com/
+    - img "https://d9b6rardqz97a.cloudfront.net/wp-content/uploads/2025/01/28175743/compra-asistencias-servicios-Bol-escritorio-min-2048x235.webp" [ref=e298]
+  - generic [ref=e301]:
+    - paragraph [ref=e303]:
+      - strong [ref=e304]: ¿Tiene dudas?
+      - text: ¡Nosotros respondemos!
+    - generic [ref=e305]:
+      - tablist [ref=e308]:
+        - tab " ¿Por qué Seguros Bolívar deja de vender el SOAT?" [ref=e313] [cursor=pointer]:
+          - generic [ref=e314]: 
+          - generic [ref=e317]: ¿Por qué Seguros Bolívar deja de vender el SOAT?
+        - tab " ¿Desde cuándo van a dejar de vender SOAT?" [ref=e323] [cursor=pointer]:
+          - generic [ref=e324]: 
+          - generic [ref=e327]: ¿Desde cuándo van a dejar de vender SOAT?
+        - tab " ¿Qué debo hacer si tengo dudas o reclamos?" [ref=e333] [cursor=pointer]:
+          - generic [ref=e334]: 
+          - generic [ref=e337]: ¿Qué debo hacer si tengo dudas o reclamos?
+      - generic [ref=e344]:
+        - paragraph [ref=e347]: ¿No encuentra lo que busca?
+        - paragraph [ref=e349]: Si necesita información adicional, puede preguntarle a nuestra inteligencia artificial.
+        - button "Hablar con OlivIA" [ref=e353] [cursor=pointer]:
+          - generic [ref=e354]: 
+          - generic [ref=e355]: Hablar con OlivIA
+  - img "Clic para ir obtener ayuda" [ref=e359] [cursor=pointer]
+  - contentinfo [ref=e361]:
+    - generic [ref=e364]:
+      - generic [ref=e366]:
+        - button "Acerca de Nosotros": Acerca de Nosotros 
+        - list [ref=e369]:
+          - listitem [ref=e370]:
+            - link "Quiénes somos" [ref=e371] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/quienes-somos
+          - listitem [ref=e372]:
+            - link "Gobierno Corporativo" [ref=e373] [cursor=pointer]:
+              - /url: https://sostenibilidad.segurosbolivar.com/gobierno-corporativo
+          - listitem [ref=e374]:
+            - link "Junta Directiva" [ref=e375] [cursor=pointer]:
+              - /url: https://sostenibilidad.segurosbolivar.com/gobierno-corporativo
+          - listitem [ref=e376]:
+            - link "Superintendencia Financiera" [ref=e377] [cursor=pointer]:
+              - /url: https://www.superfinanciera.gov.co/
+          - listitem [ref=e378]:
+            - link "Sistema de atención al consumidor financiero" [ref=e379] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/sistema-de-atencion-al-consumidor-financiero
+          - listitem [ref=e380]:
+            - link "Educación Financiera" [ref=e381] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/comunicaciones/4939-educacion-financiera-0824/
+          - listitem [ref=e382]:
+            - link "Nuestros asesores" [ref=e383] [cursor=pointer]:
+              - /url: https://d9b6rardqz97a.cloudfront.net/uploadfile/SUCIS.pdf
+          - listitem [ref=e384]:
+            - link "Sostenibilidad" [ref=e385] [cursor=pointer]:
+              - /url: https://sostenibilidad.segurosbolivar.com/
+          - listitem [ref=e386]:
+            - link "Canales de atención" [ref=e387] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/canales-de-atencion
+          - listitem [ref=e388]:
+            - link "Atención ARL y Centros médicos" [ref=e389] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/arl/atencion-arl-centros-medicos
+          - listitem [ref=e390]:
+            - link "Mapa del sitio" [ref=e391] [cursor=pointer]:
+              - /url: https://www.segurosbolivar.com/mapa-sitio
+          - listitem [ref=e392]:
+            - link "SUCIS - Superintendencia Financiera" [ref=e393] [cursor=pointer]:
+              - /url: https://www.superfinanciera.gov.co/SUCISWeb/faces/reporte/consultaSUCIS.xhtml
+          - listitem [ref=e394]:
+            - link "Elija sus canales de contacto" [ref=e395] [cursor=pointer]:
+              - /url: https://ley2300.segurosbolivar.com/
+      - generic [ref=e397]:
+        - generic [ref=e399]:
+          - button "Informes": Informes 
+          - list [ref=e402]:
+            - listitem [ref=e403]:
+              - link "Informes de Gestión y Financieros" [ref=e404] [cursor=pointer]:
+                - /url: https://www.segurosbolivar.com/informes-financieros
+        - generic [ref=e405]:
+          - paragraph [ref=e407]: Contacto
+          - generic [ref=e408]:
+            - paragraph [ref=e409]:
+              - text: "WhatsApp:"
+              - link "322 3 322 322" [ref=e410] [cursor=pointer]:
+                - /url: https://api.whatsapp.com/send?phone=573223322322
+              - text: "Celular:"
+              - link "#322" [ref=e411] [cursor=pointer]:
+                - /url: tel:%23322
+              - text: "Línea Nacional:"
+              - link "01 8000 123 322" [ref=e412] [cursor=pointer]:
+                - /url: tel:018000123322
+              - text: "Línea Bogotá:"
+              - link "601 312 2122" [ref=e413] [cursor=pointer]:
+                - /url: tel:6013122122
+              - text: "Sede Administrativa: Av. Dorado No. 68B – 31, Bogotá"
+            - paragraph [ref=e414]:
+              - text: "Para notificaciones judiciales escríbanos a:"
+              - link "notificaciones@segurosbolivar.com" [ref=e415] [cursor=pointer]:
+                - /url: mailto:notificaciones@segurosbolivar.com
+                - strong [ref=e416]: notificaciones@segurosbolivar.com
+    - generic [ref=e417]:
+      - list [ref=e419]:
+        - listitem [ref=e420]:
+          - link "Grupo Bolívar" [ref=e421] [cursor=pointer]:
+            - /url: https://www.grupobolivar.com.co
+        - listitem [ref=e422]:
+          - link "Asistencia Bolívar" [ref=e423] [cursor=pointer]:
+            - /url: https://asistenciabolivar.com
+        - listitem [ref=e424]:
+          - link "Ciencuadras" [ref=e425] [cursor=pointer]:
+            - /url: https://www.ciencuadras.com
+        - listitem [ref=e426]:
+          - link "Reaseguradores" [ref=e427] [cursor=pointer]:
+            - /url: https://www.segurosbolivar.com/reaseguradores
+        - listitem [ref=e428]:
+          - link "Desarrolladores" [ref=e429] [cursor=pointer]:
+            - /url: https://www.segurosbolivar.com/conecta
+        - listitem [ref=e430]:
+          - link "Proveedores" [ref=e431] [cursor=pointer]:
+            - /url: https://www.segurosbolivar.com/proveedores
+        - listitem [ref=e432]:
+          - link "Avalúos de crédito" [ref=e433] [cursor=pointer]:
+            - /url: https://www.segurosbolivar.com/avaluos
+        - listitem [ref=e434]:
+          - link "Trabaje con nosotros" [ref=e435] [cursor=pointer]:
+            - /url: https://www.segurosbolivar.com/img/laboral/index.html
+      - generic [ref=e437]:
+        - generic [ref=e438]:
+          - generic [ref=e439]:
+            - link "Clic para ir al Facebook de Seguros Bolívar" [ref=e441] [cursor=pointer]:
+              - /url: https://www.facebook.com/SegurosBolivar
+              - img [ref=e442]
+            - link "Clic para ir al canal de YouTube de Seguros Bolívar" [ref=e445] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/MiRED322
+              - img [ref=e446]
+            - link "Clic para ir al Twitter de Seguros Bolívar" [ref=e449] [cursor=pointer]:
+              - /url: https://twitter.com/segurosbolivar
+              - img [ref=e450]
+            - link "Clic para ir al Instagram de Seguros Bolívar" [ref=e453] [cursor=pointer]:
+              - /url: https://www.instagram.com/segurosbolivaroficial/
+              - img [ref=e454]
+          - generic [ref=e456]:
+            - link "Clic para ir al LinkedIn de Seguros Bolívar" [ref=e458] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/seguros-bolivar/mycompany/
+              - img [ref=e459]
+            - link "Clic para ir al TikTok de Seguros Bolívar" [ref=e462] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@segurosbolivar
+              - img [ref=e463]
+            - link "Clic para ir al Spotify de Seguros Bolívar" [ref=e466] [cursor=pointer]:
+              - /url: https://open.spotify.com/show/4Q8eZC3bcyGVRwAJCsJXHo?si=LmOucCj_SmWpizLJKKyfig
+              - img [ref=e467]
+        - list [ref=e470]:
+          - listitem [ref=e471]:
+            - link "Términos y condiciones de uso" [ref=e472] [cursor=pointer]:
+              - /url: /terminos-y-condiciones
+          - listitem [ref=e473]:
+            - link "Políticas de Seguridad" [ref=e474] [cursor=pointer]:
+              - /url: /politicas-de-uso
+          - listitem [ref=e475]:
+            - link "Política Tratamiento de Datos" [ref=e476] [cursor=pointer]:
+              - /url: https://d9b6rardqz97a.cloudfront.net/wp-content/uploads/2024/02/16112906/240213_transv_5335_15Feb24.pdf
+          - listitem [ref=e477]:
+            - link "Normatividad Riesgos Laborales" [ref=e478] [cursor=pointer]:
+              - /url: https://d9b6rardqz97a.cloudfront.net/wp-content/uploads/2024/04/08183146/Matriz-Legal-Compilada-2024.xlsx
+          - listitem [ref=e479]:
+            - link "Ley FATCA" [ref=e480] [cursor=pointer]:
+              - /url: /ley-fatca
+        - paragraph [ref=e482]: © 2025 - Compañía de Seguros Bolívar S.A. - Seguros Comerciales Bolívar S.A. - Todos los derechos reservados.
+        - img "Logo Superintendencia Financiera de Colombia" [ref=e485]
+```
